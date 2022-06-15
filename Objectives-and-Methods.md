@@ -4,7 +4,7 @@ Contributing authors to this document are David Garvey and Tien Barley.
 
 
 
-Objectives and Methods
+# Objectives and Methods:
 
 The model of the population dynamics in an ecosystem with a predator, prey, and scavenger, developed by Jansen and Gorder, was initially aimed at understanding the Arctic ecosystem, composed of polar bears (predators), seals (prey), lemmings (resources), and foxes (scavengers) along with the amount of dead seals (quarry) for the foxes. The model was designed in hopes of predicting fluctuations in population sizes based on the interactions between the ecosystem’s inhabitants. This model serves as an extension to the work of Lotka and Volterra, whose work primarily focuses on systems involving only predators and prey.
 
