@@ -1,6 +1,6 @@
 Welcome to the predator_prey_gui wiki!
 
-Contributing authors to this document are David Garvey and Tien Barley. 
+Contributing authors to this wiki are David Garvey and Tien Barley. 
 
 
 
